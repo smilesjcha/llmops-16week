@@ -6,6 +6,7 @@
 
 - **[HTML 강의안 · 비용·지연시간·용량 계획](https://smilesjcha.github.io/llmops-16week/week14/lecture/)** · 장표별 합성 내레이션과 자막, 자율 실습에서 일시정지
 - [학생용 PDF](https://smilesjcha.github.io/llmops-16week/output/pdf/14_week14_cost_latency_capacity.pdf) · [VS Code 자율 실습](week14/lab/README.md) · [내레이션 원고](https://smilesjcha.github.io/llmops-16week/week14/lecture/instructor/)
+- **[13–14주차 통합 과제 · 상담 AI 운영 개선 검토](https://smilesjcha.github.io/llmops-16week/week14/assignment/)** · [과제 Notebook](week14/assignment/01_operations_review.ipynb) · [판단 메모 양식](week14/assignment/memo-template.md)
 
 ## 13주차 학생용 자료
 

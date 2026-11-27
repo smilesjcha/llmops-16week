@@ -2,6 +2,8 @@
 
 **01은 합성 로그 분석, 02는 실제 Ollama 실행**입니다. 두 경로 중 하나로 운영 판단을 작성할 수 있습니다. 환경을 이미 갖췄다면 두 경로를 이어 진행해도 됩니다. [30쪽 자율 실습 안내](https://smilesjcha.github.io/llmops-16week/week14/lecture/#slide-30)
 
+13–14주차 통합 과제는 아래와 같은 Python 환경에서 과제 전용 Notebook으로 진행합니다. [과제 안내](https://smilesjcha.github.io/llmops-16week/week14/assignment/) · [과제 Notebook](../assignment/01_operations_review.ipynb)
+
 | Notebook | 시작 조건 | 결과 |
 |---|---|---|
 | [01 비용·지연·용량](notebooks/01_cost_latency_capacity.ipynb) | Python 3.11, Docker 및 모델 없이 실행 | 같은 도착 일정의 비용·완료 지연·대기열 비교 |

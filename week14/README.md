@@ -5,6 +5,7 @@
 - [HTML 강의안과 내레이션](https://smilesjcha.github.io/llmops-16week/week14/lecture/)
 - [학생용 PDF](https://smilesjcha.github.io/llmops-16week/output/pdf/14_week14_cost_latency_capacity.pdf)
 - [자율 실습](lab/README.md) · [장표별 내레이션 원고](https://smilesjcha.github.io/llmops-16week/week14/lecture/instructor/)
+- [13–14주차 통합 과제](https://smilesjcha.github.io/llmops-16week/week14/assignment/) · [과제 Notebook](assignment/01_operations_review.ipynb) · [판단 메모 양식](assignment/memo-template.md)
 
 처음에는 **연속 재생**을 누릅니다. 장표별 음성이 끝나면 다음 장으로 넘어갑니다. **30쪽 자율 실습 안내 음성**이 끝나면 멈춥니다. 실습은 01 또는 02 가운데 원하는 경로로 진행하고, 뒤 설명은 **해설 이어 보기**로 43쪽부터 재생합니다. 31–42쪽에서도 장표별 음성을 들을 수 있습니다.
 
