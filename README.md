@@ -2,6 +2,11 @@
 
 현행 LLMOps 수업의 강의안·실습·프로젝트 운영 문서와 2025년 2학기 보존본을 함께 관리하는 저장소다. 2025년 공개 Notion 커리큘럼, 실제 PPTX/PDF와 기존 실습 repository는 `AS-IS` 자료로 보존하고, 현행 학기 설계는 별도 문서에서 관리한다.
 
+## 14주차 학생용 자료
+
+- **[HTML 강의안 · 비용·지연시간·용량 계획](https://smilesjcha.github.io/llmops-16week/week14/lecture/)** · 장표별 합성 내레이션과 자막, 자율 실습에서 일시정지
+- [학생용 PDF](https://smilesjcha.github.io/llmops-16week/output/pdf/14_week14_cost_latency_capacity.pdf) · [VS Code 자율 실습](week14/lab/README.md) · [내레이션 원고](https://smilesjcha.github.io/llmops-16week/week14/lecture/instructor/)
+
 ## 13주차 학생용 자료
 
 - **[HTML 강의안 · 안전성과 운영 정책](https://smilesjcha.github.io/llmops-16week/week13/lecture/)** · 56장, 발표자 모드

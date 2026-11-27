@@ -45,3 +45,6 @@ week12/**/*.sqlite3*
 
 # Private local runs from the Week 13 teaching exercise.
 week13/lab/reports/
+
+# Local Week 14 student runs and playback checks.
+week14/lab/reports/

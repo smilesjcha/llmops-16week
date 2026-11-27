@@ -1,0 +1,2 @@
+# Python 3.11. Reuse the tested Week 13 policy/telemetry profile.
+-r week13-lab.txt
