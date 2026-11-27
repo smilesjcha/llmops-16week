@@ -1,0 +1,2 @@
+# Use the tested Python 3.11 Langfuse profile already used in Week 11.
+-r week11-langfuse.txt

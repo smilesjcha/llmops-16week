@@ -1,0 +1,35 @@
+/* Week 13 slide layouts over the course's existing presenter base. */
+.slide .here{border:2px solid var(--blue);background:var(--wash);padding:14px;color:var(--blue)}
+.slide .roadmap strong{margin-right:8px;font-variant-numeric:tabular-nums}
+.slide .phase h3{font-size:21px;font-weight:700;color:var(--muted);margin:0 0 12px}
+.phase .step{padding:17px 22px}.phase .step strong{margin-bottom:8px}.phase .number{font-size:17px;margin-bottom:6px}
+.policy-walk .phase+.phase{margin-top:21px}
+.policy-walk .node.walk-active{border-top-color:var(--blue);outline:2px solid var(--blue);outline-offset:-2px}
+.stream-timeline{display:grid;grid-template-columns:190px repeat(3,minmax(0,1fr));gap:12px}
+.stream-timeline>.time-label{color:var(--muted);font-size:20px}
+.stream-timeline>.lane-label,.stream-timeline>.time-cell{border-top:2px solid var(--rule);padding:19px 15px}
+.stream-timeline>.time-cell{background:var(--wash);min-width:0}
+.stream-timeline>.time-cell:last-child{border-color:var(--blue)}
+.slide .screen-study figure img{height:auto;max-height:394px}
+.slide pre code{font-size:1em}
+.slide .source{max-width:95%;overflow-wrap:anywhere}
+.slide .table-wrap td,.slide .table-wrap th{overflow-wrap:anywhere}
+.slide .table-wrap td code{overflow-wrap:anywhere}
+@media screen and (max-width:900px){
+ :root:not(.presentation-mode) .slide .phase .flow{flex-direction:column}
+ :root:not(.presentation-mode) .slide .phase .connector{transform:rotate(90deg)}
+ :root:not(.presentation-mode) .slide .screen-study figure img{max-height:none}
+}
+@media screen and (max-width:540px){
+ :root:not(.presentation-mode) .slide pre{font-size:17px;padding:15px}
+ :root:not(.presentation-mode) .slide .table-wrap td{grid-template-columns:72px minmax(0,1fr)}
+ :root:not(.presentation-mode) .slide .roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ :root:not(.presentation-mode) .slide .stream-timeline{grid-template-columns:minmax(0,1fr);gap:4px}
+ :root:not(.presentation-mode) .slide .time-label{display:none}
+ :root:not(.presentation-mode) .slide .lane-label{margin-top:12px}
+ :root:not(.presentation-mode) .slide .statement{font-size:36px}
+ :root:not(.presentation-mode) .slide .quote{font-size:31px}
+ :root:not(.presentation-mode) .slide .flow{flex-direction:column}
+ :root:not(.presentation-mode) .slide .connector{transform:rotate(90deg)}
+}
+@media print{.policy-walk .node.walk-active{outline:none;border-top-color:var(--ink)}}
