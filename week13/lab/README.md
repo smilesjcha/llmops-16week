@@ -5,6 +5,7 @@
 - [01 권한과 공급자 오류](notebooks/01_policy_and_failure_cases.ipynb)
 - [02 Ollama와 Langfuse 감사 기록](notebooks/02_ollama_langfuse_audit.ipynb)
 - [강의안 40쪽 실습 시작](https://smilesjcha.github.io/llmops-16week/week13/lecture/#slide-40)
+- [교수용 셀별 진행과 설명 포인트](https://smilesjcha.github.io/llmops-16week/week13/lecture/instructor/#lab-cells)
 
 ## VS Code의 Python 환경
 
@@ -55,6 +56,14 @@ docker compose -f week11/lab/langfuse/compose.yaml ps
 | 3 | C02 DENY, C03 REVIEW. 생성 호출 없음 | C02·C03 링크 → 왼쪽 목록에는 권한과 감사만 있습니다. |
 | 4 | 서버에 저장된 Trace 3건과 생성 여부 `[True, False, False]` | `03-audit` → 오른쪽 Output에서 사유·정책 버전·호출 여부를 확인합니다. |
 | 5 | `week13/lab/reports/trace-evidence.json` | 로컬 파일과 Trace 주소는 본인 PC에서 확인합니다. |
+
+**셀 4 실행 후 Langfuse 시연**
+
+1. **C01 Trace → Tree → `02-ollama-generation` → Metadata.** `generation_ms`와 `finish_reason`을 확인합니다. 이 작업이 실제 모델 호출입니다. 답변의 기준일과 미착용 조건은 VS Code의 셀 2 출력에서 원문 규정과 비교합니다.
+2. **C02 DENY Trace → Tree → `01-permission` → `03-audit` → Preview의 Output.** 생성 작업이 없고 `DENY`, `access_denied`, `support-policy-v2`, `model_attempted=false`가 남습니다. 서비스가 모델을 부르기 전에 권한을 확인한 증거입니다.
+3. **C03 REVIEW Trace → Tree → `03-audit` → Preview의 Output.** `REVIEW`, `ownership_unverified`, `model_attempted=false`를 C02와 비교합니다. 사유 코드로 권한 불일치와 확인 불가를 구분합니다. 셀 5로 돌아와 결과를 저장합니다.
+
+같은 시연 순서가 02번 Notebook의 셀 4 아래와 강의안 46–48쪽 발표자 노트에도 있습니다. [실제 감사 화면](https://smilesjcha.github.io/llmops-16week/week13/lecture/#slide-48)
 
 **답변 검토 예시**
 

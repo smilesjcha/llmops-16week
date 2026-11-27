@@ -6,7 +6,7 @@
 |---|---|
 | HTML 강의안 | [GitHub Pages](https://smilesjcha.github.io/llmops-16week/week13/lecture/) |
 | 학생용 PDF | [56쪽 인쇄본](https://smilesjcha.github.io/llmops-16week/output/pdf/13_week13_safety_and_governance.pdf) |
-| 교수용 | [페이지별 진행·설명 노트](https://smilesjcha.github.io/llmops-16week/week13/lecture/instructor/) |
+| 교수용 | [페이지별 진행·설명 노트](https://smilesjcha.github.io/llmops-16week/week13/lecture/instructor/) · [실습 셀별 진행·Langfuse 클릭 순서](https://smilesjcha.github.io/llmops-16week/week13/lecture/instructor/#lab-cells) |
 | VS Code | [설치와 셀별 실습](lab/README.md) |
 
 강의안의 **발표자 모드**를 클릭하면 현재·다음 장표와 설명 노트를 보는 별도 창을 엽니다. 회의에서는 원래 강의 창만 공유하고 **P**로 전체화면을 시작합니다. 발표자 창에서 글씨 크기와 장표·노트 너비를 조절하면 같은 브라우저에 저장됩니다. 로컬에서는 `lecture` 폴더의 구성 파일을 함께 유지합니다.

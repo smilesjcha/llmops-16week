@@ -1,4 +1,6 @@
 /* Week 13 slide layouts over the course's existing presenter base. */
+#notes-text p{white-space:pre-line}
+#notes-text section:first-child p{font-weight:400}
 .slide .here{border:2px solid var(--blue);background:var(--wash);padding:14px;color:var(--blue)}
 .slide .roadmap strong{margin-right:8px;font-variant-numeric:tabular-nums}
 .slide .phase h3{font-size:21px;font-weight:700;color:var(--muted);margin:0 0 12px}
