@@ -1,0 +1,28 @@
+/* Week 15 exhibits use the existing course's navigation and print layout. */
+.slide[data-kind="cover"] .body { justify-content: end; padding-bottom: 60px; }
+.cover-line15 { color: var(--light); font-size: 30px; max-width: 26ch; }
+.agenda15 { width: 100%; list-style: none; margin: 0; padding: 0; }
+.agenda15 li { display: grid; grid-template-columns: minmax(180px, .9fr) minmax(80px, .4fr) minmax(0, 2.1fr); gap: 20px; border-bottom: 1px solid var(--rule); padding: 14px 0; margin: 0; }
+.agenda15 span:first-of-type { color: var(--muted); }
+.agenda15 strong, .agenda15 span { min-width: 0; overflow-wrap: break-word; word-break: keep-all; }
+.case-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: 32px; }
+.case-layout .row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 13px 0; }
+.case-layout figure { margin: 0; }
+.case-layout figure img { display: block; width: 100%; height: auto; max-height: 430px; object-fit: contain; }
+.case-layout figcaption { margin-top: 10px; color: var(--muted); font-size: 18px; }
+.statement15 > p + p { margin-top: 18px; color: var(--muted); }
+.bars15 { display: grid; gap: 26px; }
+.meter15 { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(0, 5fr) 7.5ch; align-items: center; gap: 18px; }
+.meter15 > strong:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.track15 { display: block; background: var(--wash); height: 26px; }
+.track15 > span { display: block; height: 100%; background: var(--blue); }
+.meter15:last-child .track15 span { background: var(--navy); }
+.slide .pageno { flex: 0 0 auto; }
+@media screen and (max-width: 1100px), screen and (max-height: 640px) {
+  :root:not(.presentation-mode) .case-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  :root:not(.presentation-mode) .agenda15 li { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+  :root:not(.presentation-mode) .agenda15 li span:last-child { grid-column: 1 / -1; }
+  :root:not(.presentation-mode) .slide[data-kind="cover"] .body { padding-bottom: 24px; }
+  :root:not(.presentation-mode) .cover-line15 { font-size: 24px; }
+  :root:not(.presentation-mode) .meter15 { grid-template-columns: 6ch minmax(0, 1fr) 7.5ch; gap: 10px; }
+}
