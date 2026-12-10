@@ -4,7 +4,7 @@
 
 ## 15주차 학생용 자료
 
-- **[HTML 강의안 · 기말 프로젝트 통합 검증과 발표 리허설](https://smilesjcha.github.io/llmops-16week/week15/lecture/)** · 40장, 발표자 모드
+- **[HTML 강의안 · 기말 프로젝트 통합 검증과 발표 리허설](https://smilesjcha.github.io/llmops-16week/week15/lecture/)** · 44장, 발표자 모드, 팀별 5분 영상 안내
 - [학생용 PDF](https://smilesjcha.github.io/llmops-16week/output/pdf/15_week15_capstone_rehearsal.pdf) · [프로젝트 리허설 기록지](week15/rehearsal-worksheet.md) · [발표자 노트](week15/lecture/lecture-notes.md)
 
 ## 14주차 학생용 자료
