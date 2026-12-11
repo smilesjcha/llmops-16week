@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 from week15_content import CHAPTERS, SOURCES, slides
+from week15_presenter_cues import CUES
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / 'week12/lecture'
@@ -28,6 +29,8 @@ def data_url(path, mime):
 
 
 def note_blocks(slide):
+    if slide['page'] in CUES:
+        return [*CUES[slide['page']], ('질문이 나올 때', slide['question'] + '\n' + slide['answer'])]
     blocks = [('설명과 진행', slide['note']), ('확인 질문', slide['question']), ('기대 답변', slide['answer'])]
     if slide['sources']:
         blocks.append(('참고 자료', '\n'.join(SOURCES[key][0] for key in slide['sources'])))
@@ -60,7 +63,16 @@ fonts = ''.join(
     for weight, style in [(400,'Regular'), (700,'Bold')]
 )
 styles = (TEMPLATE/'deck.css').read_text() + (OUT/'layout.css').read_text() + fonts
-engine = adapt((TEMPLATE/'deck.js').read_text())
+def presenter_links(script, paragraph_name):
+    original = paragraph_name + ".textContent=lines.join('\\n')"
+    assert original in script
+    script = script.replace(original, f"appendNoteText({paragraph_name},lines.join('\\n'))")
+    detail = 'https://github.com/smilesjcha/llmops-16week/blob/main/week15/lecture/lecture-notes.md#note-'
+    script = script.replace("'instructor/index.html#page-'+", f"'{detail}'+")
+    return (OUT/'note-links.js').read_text() + '\n' + script
+
+
+engine = presenter_links(adapt((TEMPLATE/'deck.js').read_text()), 'paragraph')
 engine = re.sub(r" const slider=\$\('#sample-n'\);.*?(?= const viewer=)", '', engine, flags=re.S)
 controls_ast = ast.parse((ROOT/'scripts/build_week11_html.py').read_text())
 controls = next(ast.literal_eval(node.value) for node in controls_ast.body if isinstance(node,ast.Assign)
@@ -78,7 +90,10 @@ controls = controls.replace('11주차','15주차').replace('예: 기권, Langfus
     + '<body><main id="preview-root" inert></main>'
     + f'<script>{adapt((TEMPLATE/"preview.js").read_text())}</script></body></html>', encoding='utf-8')
 for name in ('presenter.html','presenter.css','presenter.js'):
-    (OUT/name).write_text(adapt((PREVIOUS/name).read_text()), encoding='utf-8')
+    content = adapt((PREVIOUS/name).read_text())
+    if name == 'presenter.js':
+        content = presenter_links(content, 'p')
+    (OUT/name).write_text(content, encoding='utf-8')
 
 notes = ['# 15주차 발표자 노트\n', '강의 창에서 **발표자 모드**를 열고 학생에게는 강의 창만 공유합니다. 전체화면은 **P**, 목차는 **O**입니다.\n']
 start = 1
@@ -86,6 +101,7 @@ for end, chapter, time in CHAPTERS:
     notes.append(f'\n## {chapter} ({time})\n\n{start}–{end}쪽\n')
     for slide in slides[start-1:end]:
         title = slide['title'].replace('<br>',' ')
+        notes.append(f'\n<a id="note-{slide["page"]}"></a>\n')
         notes.append(f'\n### {slide["page"]:02}. {title}\n')
         for label, text in note_blocks(slide):
             if label == '참고 자료':

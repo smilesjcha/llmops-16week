@@ -1,3 +1,20 @@
+// Render the course-authored Markdown links while leaving the rest of each cue as text.
+function appendNoteText(paragraph, text) {
+  const pattern = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)/g;
+  let start = 0;
+  for (const match of text.matchAll(pattern)) {
+    paragraph.append(text.slice(start, match.index));
+    const link = document.createElement('a');
+    link.href = match[2];
+    link.textContent = match[1];
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    paragraph.append(link);
+    start = match.index + match[0].length;
+  }
+  paragraph.append(text.slice(start));
+}
+
 (() => {
  const $=s=>document.querySelector(s),protocol='llmops-week15-presenter-v1',previewProtocol='llmops-week15-preview-v1';
  const session=location.hash.slice(1),parent=window.opener,origin=location.protocol==='file:'?'*':location.origin;
@@ -144,14 +161,14 @@
   $('#position').textContent=state.page+' / '+state.count;$('#footer-position').textContent=state.page+' / '+state.count;
   $('#chapter').textContent=state.chapter;$('#slide-title').textContent=state.title;
   $('#next-title').textContent=state.page<state.count?state.nextTitle:'강의 마무리';
-  document.title=state.page+'쪽 · 교수용 발표자 노트';$('#full-note').href='instructor/index.html#page-'+state.page;
+  document.title=state.page+'쪽 · 교수용 발표자 노트';$('#full-note').href='https://github.com/smilesjcha/llmops-16week/blob/main/week15/lecture/lecture-notes.md#note-'+state.page;
   // Heartbeats do not reset the lecturer's notes, preview documents or unfinished input.
   const nextKey=state.page+'\n'+state.notes;
   if(nextKey!==contentKey){
    contentKey=nextKey;const root=$('#notes');root.replaceChildren();
    for(const block of state.notes.split('\n\n')){
     const [title,...lines]=block.split('\n'),section=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');
-    h.textContent=title;p.textContent=lines.join('\n');section.append(h,p);root.append(section);
+    h.textContent=title;appendNoteText(p,lines.join('\n'));section.append(h,p);root.append(section);
    }
    $('#jump').value=state.page;$('#jump').max=state.count;root.scrollTop=0;$('#visual-pane').scrollTop=0;window.scrollTo({top:0,behavior:'instant'});
   }
