@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / 'week12/lecture'
 PREVIOUS = ROOT / 'week13/lecture'
 OUT = ROOT / 'week15/lecture'
-TITLE = '기말 프로젝트 통합 검증과 발표 리허설'
+TITLE = '기말 프로젝트와 AI 제작 사례'
 HEAD = '<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
 
 

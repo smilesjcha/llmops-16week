@@ -36,3 +36,28 @@
   :root:not(.presentation-mode) .timeline15 span { font-size: 14px; padding-inline: 2px; }
   :root:not(.presentation-mode) .decision-lanes > div { padding: 9px; }
 }
+
+.release15,.reel15 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; }
+.release15 article { border-top:2px solid var(--ink); padding:24px 12px 0 0; }
+.brand-slot15 { height:94px; display:flex; align-items:center; }
+.brand15 { width:54px; height:54px; object-fit:contain; vertical-align:middle; }
+.brand-slot15 img[src*="muse"] { width:150px; }
+.release15 small { font-size:20px; color:var(--muted); }
+.release15 h3 { margin:8px 0 12px; font-size:38px; }
+.release-example15 { margin-top:20px; padding-top:14px; border-top:1px solid var(--rule); }
+.policy15 { display:grid; grid-template-columns:1fr 2fr; gap:40px; align-items:center; }
+.policy15 > div:first-child { background:var(--wash); padding:38px; }
+.policy15 h3 { font-size:42px; margin:18px 0 10px; }
+.policy15 .row { grid-template-columns:120px 1fr; gap:16px; }
+.agent-figure15,.reel15 figure { margin:0; }
+.agent-figure15 img,.reel15 img { width:100%; display:block; }
+.agent-figure15 figcaption,.reel15 figcaption { margin-top:14px; font-size:19px; color:var(--muted); }
+.media-pricing15 .brand15 { width:32px; height:32px; margin-right:10px; }
+.media-pricing15 td:first-child { min-width:195px; }
+.reel15 + .rows .row,.closing15 + .rows .row { padding:12px 0; }
+.closing15 { border-left:6px solid var(--blue); padding-left:26px; }
+.closing15 h3 { font-size:58px; line-height:1.15; margin:10px 0 0; }
+@media screen and (max-width:850px) {
+  :root:not(.presentation-mode) .release15,:root:not(.presentation-mode) .reel15,:root:not(.presentation-mode) .policy15 { grid-template-columns:1fr; }
+  :root:not(.presentation-mode) .closing15 h3 { font-size:38px; }
+}

@@ -4,7 +4,8 @@
 
 ## 15주차 학생용 자료
 
-- **[HTML 강의안 · 기말 프로젝트 통합 검증과 발표 리허설](https://smilesjcha.github.io/llmops-16week/week15/lecture/)** · 48장, 발표자 모드, 영상·발표 자료·보고서 안내
+- **[HTML 강의안 · 기말 프로젝트와 AI 제작 사례](https://smilesjcha.github.io/llmops-16week/week15/lecture/)** · 55장, 교수 시연·사례 강의, 발표자 모드
+- [최신 AI 비서와 콘텐츠 제작](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-49) · [ReAct로 보는 비서 아키텍처](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-51)
 - [기말 프로젝트 공통 평가 기준 · 100점](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-45)
 - [학생용 PDF](https://smilesjcha.github.io/llmops-16week/output/pdf/15_week15_capstone_rehearsal.pdf) · [프로젝트 리허설 기록지](week15/rehearsal-worksheet.md) · [발표자 노트](week15/lecture/lecture-notes.md)
 

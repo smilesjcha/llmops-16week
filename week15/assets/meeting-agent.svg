@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 410" role="img" aria-labelledby="title desc">
+<title id="title">회의 준비 비서의 실행 구조</title><desc id="desc">요청을 받은 모델은 일정 조회 또는 문서 검색 도구를 고른다. 실행 결과가 다음 선택의 입력이 된다. 근거가 모이면 출처가 있는 브리핑 초안을 만들고 발송 전에 사용자가 확인한다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#2863cc" stroke-width="2"/></marker></defs>
+<g fill="none" stroke="#2863cc" stroke-width="3" marker-end="url(#arrow)"><path d="M210 151H292"/><path d="M585 120H790"/><path d="M792 194H585"/><path d="M435 218V298"/><path d="M585 343H790"/></g>
+<g fill="#edf3ff" stroke="#bbcce5" stroke-width="2"><rect x="8" y="104" width="202" height="94" rx="12"/><rect x="796" y="64" width="452" height="175" rx="12"/><rect x="295" y="301" width="290" height="85" rx="12"/><rect x="796" y="301" width="452" height="85" rx="12"/></g>
+<rect x="296" y="64" width="285" height="152" rx="12" fill="#102747"/>
+<g font-family="Helvetica Neue,Apple SD Gothic Neo,sans-serif" text-anchor="middle" fill="#142c4c">
+<g font-size="26" font-weight="bold"><text x="109" y="144">사용자 요청</text><text x="439" y="127" fill="white">모델의 다음 선택</text><text x="1022" y="113">도구 실행</text><text x="439" y="339">브리핑 초안</text><text x="1022" y="339">사람 확인 후 발송</text></g>
+<g font-size="19"><text x="109" y="176">“내일 회의 준비”</text><text x="439" y="165" fill="white">조회 · 추가 탐색 · 종료</text><text x="1022" y="153">캘린더에서 회의 이름 확인</text><text x="1022" y="190">문서함에서 같은 이름의 자료 검색</text><text x="687" y="104">행동 요청</text><text x="687" y="180">관찰 결과</text><text x="505" y="271">근거 확보</text><text x="439" y="368">안건과 출처 표시</text><text x="1022" y="368">수신자와 내용을 확인하고 기록</text></g></g></svg>
