@@ -18,6 +18,14 @@
 .track15 > span { display: block; height: 100%; background: var(--blue); }
 .meter15:last-child .track15 span { background: var(--navy); }
 .slide .pageno { flex: 0 0 auto; }
+.timeline15 { display: flex; gap: 4px; }
+.timeline15 span { flex: var(--seconds) 1 0; min-width: 0; padding: 12px 8px; background: var(--wash); color: var(--navy); font-size: 20px; font-weight: 700; text-align: center; }
+.timeline15 span:nth-child(2) { background: var(--navy); color: var(--inverse); }
+.decision15 { display: grid; gap: 10px; text-align: center; max-width: 960px; width: 100%; margin-inline: auto; }
+.decision15 p { margin-inline: auto; font-size: .9em; }
+.decision-input { padding: 9px 16px; border-bottom: 2px solid var(--rule); }
+.decision-lanes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.decision-lanes > div { padding: 13px 16px; background: var(--wash); border-top: 3px solid var(--blue); }
 @media screen and (max-width: 1100px), screen and (max-height: 640px) {
   :root:not(.presentation-mode) .case-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   :root:not(.presentation-mode) .agenda15 li { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
@@ -25,4 +33,6 @@
   :root:not(.presentation-mode) .slide[data-kind="cover"] .body { padding-bottom: 24px; }
   :root:not(.presentation-mode) .cover-line15 { font-size: 24px; }
   :root:not(.presentation-mode) .meter15 { grid-template-columns: 6ch minmax(0, 1fr) 7.5ch; gap: 10px; }
+  :root:not(.presentation-mode) .timeline15 span { font-size: 14px; padding-inline: 2px; }
+  :root:not(.presentation-mode) .decision-lanes > div { padding: 9px; }
 }

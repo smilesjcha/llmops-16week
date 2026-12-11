@@ -1,6 +1,6 @@
 # 15주차 · 기말 프로젝트 통합 검증과 발표 리허설
 
-2026년 12월 11일 · 온라인 수업 · 100분 · 46장
+2026년 12월 11일 · 온라인 수업 · 100분 · 48장
 
 - [HTML 강의안](https://smilesjcha.github.io/llmops-16week/week15/lecture/) · [학생용 PDF](https://smilesjcha.github.io/llmops-16week/output/pdf/15_week15_capstone_rehearsal.pdf)
 - [장표별 발표자 노트](lecture/lecture-notes.md) · [프로젝트 리허설 기록지](rehearsal-worksheet.md)
@@ -14,8 +14,10 @@
 | 25–42 | 16–22 | 정상·실패·경계와 기준·후보 비교 |
 | 42–57 | 23–29 | 비용·지연·안전 판단과 복구 계획 |
 | 57–85 | 30–36 | 프로젝트에서 세 사례 실행, 한 가지 개선 |
-| 85–100 | 37–46 | 5분 영상과 대체 제출 형식, 주제별 검증 방향, 90초 압축 리허설 |
+| 85–100 | 37–48 | 제출 형식과 주제별 검증, 100점 공통 평가표, 90초 압축 리허설 |
 
-기말 프로젝트는 **5분 발표 영상(MP4·재생 링크), 발표 자료(PDF·PPTX), 프로젝트 보고서(PDF·HTML)** 중 하나를 선택해 팀별로 제출합니다. 개인 프로젝트는 본인이 제출합니다. 형식과 관계없이 대표 입력·실행 결과, 검증 비교표, 실패 대응과 남은 한계를 담습니다. 영상에는 AI로 대본·자막·내레이션·편집을 보완해 보세요. 제출 경로와 마감은 소속별 공지를 확인합니다. [형식별 필수 항목](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-43) · [주제별 검증 방향](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-44)
+기말 프로젝트는 **5분 발표 영상(MP4·재생 링크), 발표 자료(PDF·PPTX), 프로젝트 보고서(PDF·HTML)** 중 하나를 선택해 팀별로 제출합니다. 개인 프로젝트는 본인이 제출합니다. 형식과 관계없이 대표 입력·실행 결과, 검증 비교표, 실패 대응과 남은 한계를 담습니다. 영상에는 AI로 대본·자막·내레이션·편집을 보완해 보세요. **제출 마감은 12월 17일(목) 23:59 한국시간**입니다. 소속별로 안내된 LMS 또는 이메일로 제출합니다. [형식별 필수 항목](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-43) · [주제별 검증 방향](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-44)
 
 작년 Capstone 프로젝트의 평가·재현성 흐름과 13–14주차 안전·운영 실습을 연결합니다. 사례의 수치와 검증용 입력은 장표에서 수업 예시 또는 시뮬레이션으로 표시합니다.
+
+세 제출 형식에는 문제와 사용자 가치 15점, 핵심 기능과 재현성 25점, 검증과 결과 해석 25점, 운영 위험과 실패 대응 20점, 결론과 전달 15점을 동일하게 적용합니다. 제출 전 증거 위치를 기록지에 적어 확인하세요. [45쪽 · 기말 프로젝트 공통 평가](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-45)
