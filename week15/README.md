@@ -23,7 +23,7 @@
 | 8–10분 | 5쪽 | 두 사례에서 각각 첫 사용의 성공과 발행 전 확인할 근거를 찾아보도록 안내합니다. |
 | 10–15분 | [6쪽](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-6) · [고양이섬](https://cat-holic.sungjae-cha.ai/) | ‘섬으로 들어가기’를 누르고 바닥을 눌러 고양이를 이동시킵니다. “버튼을 누른 사람과 첫 이동까지 마친 사람을 각각 세면 무엇을 알 수 있을까요?” 7–8쪽에서 첫 이동을 검증 가능한 성공 조건으로 적습니다. |
 | 15–20분 | [9쪽](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-9) · [Daily 고정 글](https://daily.sungjae-cha.ai/posts/2026-12-08-grounded-quotes/) | ‘한 줄 정의’, 본문 인용 1번, 참고 자료의 원문을 순서대로 엽니다. “인용을 붙이면 오류가 사라진다고 말해도 될까요?” 글의 ‘읽을 때 주의할 점’을 보여주고 10쪽에서 링크 존재 확인과 주장 검수를 구분합니다. |
-| 20–25분 | 11–15쪽 · [13쪽](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-13) · [고양이섬 데모 영상](https://youtu.be/IVsTRAZaZM) | 낚시 동작과 결과가 함께 보이면 일시정지합니다. “여러분의 영상에서 사용자 입력과 결과가 함께 보이는 장면은 어디인가요?” 재생이 지연되면 13쪽 정지 화면을 사용합니다. |
+| 20–25분 | 11–15쪽 · [13쪽](https://smilesjcha.github.io/llmops-16week/week15/lecture/#slide-13) · [낚시 장면 12초](https://www.youtube.com/shorts/kv8IJMRtpBo) · [전체 영상](https://youtu.be/IVsTRAZaZMY) | 낚시 동작과 결과가 함께 보이면 일시정지합니다. “여러분의 영상에서 사용자 입력과 결과가 함께 보이는 장면은 어디인가요?” 재생이 지연되면 13쪽 정지 화면을 사용합니다. |
 
 **마지막 15분**에는 85–88분에 37쪽의 장면별 담당자를 정하고, 88–93분에는 38쪽을 띄운 채 모든 프로젝트가 동시에 5분 전체를 연습합니다. 93–96분에는 39–42쪽을 참고해 보강할 장면과 담당자를 적고, 96–100분에는 43–48쪽에서 제출 형식, 평가표와 마감을 확인합니다.
 

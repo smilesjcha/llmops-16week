@@ -6,7 +6,8 @@ BASE = 'https://smilesjcha.github.io/llmops-16week/'
 REPO = 'https://github.com/smilesjcha/llmops-16week/blob/main/'
 SOURCES = {
     'cat': ('고양이섬 서비스', 'https://cat-holic.sungjae-cha.ai/'),
-    'cat-demo': ('고양이섬 공개 데모 영상', 'https://youtu.be/IVsTRAZaZM'),
+    'cat-demo': ('고양이섬 공개 데모 영상', 'https://youtu.be/IVsTRAZaZMY'),
+    'cat-fishing': ('낚시 장면 · 12초', 'https://www.youtube.com/shorts/kv8IJMRtpBo'),
     'goorm': ('구름 해커톤 강의 자료', 'https://smilesjcha.github.io/goorm-mvp-lecture/'),
     'rea': ('REA · morluto/rea', 'https://github.com/morluto/rea'),
     'daily': ('하루 한 장 Daily', 'https://daily.sungjae-cha.ai/'),
@@ -183,10 +184,10 @@ add('고양이섬 데모의 장면 선택', '실제 프로젝트 영상의 촬�
            rows(('첫 장면','낚시 동작과 잡은 물고기를 빠르게 확인'),
                 ('본편','조작과 그 결과가 이어지는 장면을 한 컷씩'),
                 ('다시 촬영','수영과 선물 장면의 화면 겹침을 수정한 뒤 교체'))),
-    '20–25분 구간에 11–12쪽을 짧게 짚고 13쪽에서 공개 영상을 엽니다. 낚시 동작과 결과가 보이는 부분만 재생한 뒤 멈추고 “두 장면 중 하나를 빼면 무엇을 확인할 수 없나요?”라고 묻습니다. 재생이 지연되면 장표의 낚시 화면으로 설명합니다. 제작 기록에서는 실제 화면의 겹침을 발견해 코드를 수정하고 다시 촬영했습니다. 학생 영상에서도 편집 전에 잘못 보이는 동작을 한 번 확인하도록 합니다.',
+    '20–25분 구간에 11–12쪽을 짧게 짚고 13쪽에서 ‘낚시 장면 · 12초’를 엽니다. 낚시 동작과 결과가 보이는 부분만 재생한 뒤 멈추고 “두 장면 중 하나를 빼면 무엇을 확인할 수 없나요?”라고 묻습니다. 재생이 지연되면 장표의 낚시 화면으로 설명합니다. 제작 기록에서는 실제 화면의 겹침을 발견해 코드를 수정하고 다시 촬영했습니다. 학생 영상에서도 편집 전에 잘못 보이는 동작을 한 번 확인하도록 합니다.',
     '결과를 가장 빨리 이해시키는 장면 하나는 무엇인가요?',
     '사용자가 한 행동과 시스템의 반응을 같이 볼 수 있는 장면입니다.',
-    sources=('cat-demo',))
+    sources=('cat-fishing','cat-demo'))
 
 add('콘텐츠 반응의 다음 행동', '공개한 화면 한 편에서 프로젝트로 이어지는 흐름',
     flow(('콘텐츠','대표 장면과 사용 이유'),
